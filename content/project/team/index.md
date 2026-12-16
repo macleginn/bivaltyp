@@ -83,7 +83,7 @@ Michael Daniel, Bulbul Musaeva: {{ language:Archi }}
 Michael Daniel, Tagir Gadzhiakhmedov, Natalia Logvinova: {{ language:Kumyk }}  
 Michael Daniel, Majsarat Musaeva: {{ language:Mehweb }}  
 Michael Daniel, Anastasia Vasilisina, Stepan Mikhajlov: {{ language:Rutul_Kina }}  
-Michael Daniel, Victor A. Friedman, Shakhmurad Gamzalaev: {{ language:Lak_Quba }}
+Michael Daniel, Victor A. Friedman, Shakhmurad Gamzalaev, Asijat Shajxova: {{ language:Lak_Quba }}
 Marah Deeb: {{ language:Arabic_South_Levantine_Nazareth }}  
 Sergey Dmitrenko: {{ language:Khmer }}  
 Vladimir Fedorov, Maria Khazhomia: {{ language:Macedonian }}  
